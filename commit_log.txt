@@ -1,3 +1,4 @@
 - Commit 2 (Low-Latency Ingestion): Build the C++ data ingestion pipeline optimized for file I/O to handle massive (500GB+) daily sequential reads.
 - Commit 3 (Outlier Detection): Implement the machine learning logic (using Scikit-learn via a Python bridge or rewritten in C++) to detect telemetric anomalies.
 - Commit 4 (Accuracy Validation): Develop the triaging logic and validate the results against a labeled subset to guarantee the 99.9% detection accuracy.
+- Commit 5 (Deployment & Polish): Dockerize the ingestion and diagnostic pipeline, add performance metrics to the logs, and finalize documentation.
