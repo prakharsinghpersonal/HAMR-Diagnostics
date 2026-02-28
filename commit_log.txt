@@ -1,0 +1,1 @@
+- Commit 2 (Low-Latency Ingestion): Build the C++ data ingestion pipeline optimized for file I/O to handle massive (500GB+) daily sequential reads.
